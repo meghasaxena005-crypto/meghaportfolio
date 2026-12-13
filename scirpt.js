@@ -1,5 +1,4 @@
 
-
 const nameTyping = document.getElementById("nameTyping");
 
 const name = "MEGHA SAXENA";
